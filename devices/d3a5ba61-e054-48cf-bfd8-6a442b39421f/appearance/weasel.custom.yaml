@@ -1,0 +1,75 @@
+patch:
+  # Windows 11 深色。保留行内拼音和横排候选，系统浅色时也使用深色。
+  style/color_scheme: win11_dark
+  style/color_scheme_dark: win11_dark
+  style/horizontal: true
+  style/inline_preedit: true
+  style/display_tray_icon: true
+  style/label_format: "%s"
+  style/mark_text: ""
+  style/hover_type: semi_hilite
+  style/paging_on_scroll: true
+
+  # 基于 150% 缩放下的微软拼音样式，整体放大约 20%。字号单位为磅。
+  style/font_face: "Segoe UI Variable Text, Microsoft YaHei UI, Segoe UI Emoji, Segoe UI Symbol"
+  style/label_font_face: "Segoe UI"
+  style/comment_font_face: "Segoe UI Variable Text, Microsoft YaHei UI, Segoe UI Emoji"
+  style/font_point: 12
+  style/label_font_point: 13
+  style/comment_font_point: 12
+  style/antialias_mode: grayscale
+
+  # 区分高亮块内边距与候选窗外边距。
+  style/layout/align_type: center
+  style/layout/linespacing: 122
+  style/layout/baseline: 100
+  style/layout/min_height: 42
+  style/layout/border_width: 0
+  style/layout/corner_radius: 10
+  style/layout/round_corner: 5
+  style/layout/margin_x: 15
+  style/layout/margin_y: 10
+  style/layout/hilite_padding_x: 10
+  style/layout/hilite_padding_y: 5
+  style/layout/hilite_spacing: 6
+  style/layout/candidate_spacing: 32
+  style/layout/spacing: 11
+  style/layout/shadow_radius: 11
+  style/layout/shadow_offset_x: 0
+  style/layout/shadow_offset_y: 5
+
+  preset_color_schemes:
+    soak:
+      name: 幽能
+      author: jianges
+      text_color: 12763842
+      back_color: 2894892
+      border_color: 4473924
+      label_color: 11908533
+      hilited_text_color: 15658734
+      hilited_back_color: 4473924
+      candidate_text_color: 15658734
+      comment_text_color: 8421504
+      hilited_candidate_text_color: 16448250
+      hilited_comment_text_color: 8947848
+      hilited_candidate_back_color: 3815994
+      hilited_label_color: 15656614
+    win11_dark:
+      name: "Windows 11 深色"
+      # 使用 ARGB，六位颜色值直接对应截图 RGB。
+      color_format: argb
+      back_color: 0x2C2C2C
+      border_color: 0x00000000
+      shadow_color: 0x70000000
+      text_color: 0xFFFFFF
+      hilited_text_color: 0xFFFFFF
+      hilited_back_color: 0x383838
+      candidate_text_color: 0xFFFFFF
+      candidate_back_color: 0x00000000
+      label_color: 0xCFCFCF
+      comment_text_color: 0xBDBDBD
+      hilited_candidate_back_color: 0x383838
+      hilited_candidate_text_color: 0xFFFFFF
+      hilited_label_color: 0xD2D2D2
+      hilited_comment_text_color: 0xD2D2D2
+      hilited_mark_color: 0x4CC2FF

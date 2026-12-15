@@ -2,4 +2,4 @@ patch:
   translator/enable_user_dict: false
   translator/enable_sentence: false
   translator/enable_completion: false
-  menu/page_size: 7
+  menu/page_size: 5

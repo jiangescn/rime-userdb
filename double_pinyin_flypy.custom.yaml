@@ -1,4 +1,5 @@
 patch:
+  menu/page_size: 5
   translator/dictionary: rime_ice
   engine/translators/+:
     - lua_translator@time_translator
